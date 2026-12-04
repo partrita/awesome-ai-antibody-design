@@ -1,4 +1,150 @@
 {
-  "generated_at": null,
-  "papers": []
+  "generated_at": "2026-12-04T12:46:40.815887+00:00",
+  "papers": [
+    {
+      "doi": "10.64898/2026.12.01.768171",
+      "title": "Two-stage Dynamic Control Enabled by Computationally Designed Nanobody Based Enzyme Inhibitors",
+      "authors": "Kim Y, Sarkar P, Yeo C, Golovsky M, Lynch MD.",
+      "venue": "bioRxiv",
+      "published": "2026-12-02",
+      "url": "https://doi.org/10.64898/2026.12.01.768171",
+      "source": "preprint",
+      "score": 8
+    },
+    {
+      "doi": "10.64898/2026.11.30.770269",
+      "title": "AbGround:Independent benchmarking of AI-designed VHH antibodies reveals a reproducibility gap",
+      "authors": "Zhang Y, Sun G, Li H, Zhang L, Zhong B, Huang W, Tan Y, Wu F, Jiang F, Yu Y.",
+      "venue": "bioRxiv",
+      "published": "2026-12-02",
+      "url": "https://doi.org/10.64898/2026.11.30.770269",
+      "source": "preprint",
+      "score": 5
+    },
+    {
+      "doi": "10.21203/rs.3.rs-11593726/v1",
+      "title": "Multidimensional phenotype-guided antigen selection for multicomponent vaccine design against Mycoplasma pneumoniae",
+      "authors": "He Y, Huang L, Wang J, Zhang H, Li H, Xiao H, Bi Y, Yang Y, Liu X, Li Z, Wang Y, Lu S, Li Q.",
+      "venue": "Research Square",
+      "published": "2026-12-02",
+      "url": "https://doi.org/10.21203/rs.3.rs-11593726/v1",
+      "source": "preprint",
+      "score": 3
+    },
+    {
+      "doi": "10.20944/preprints202612.0166.v1",
+      "title": "Mucosal Vaccine Adjuvants for Respiratory Viral Infections: Immunological Mechanisms, Novel Delivery Platforms, and Translational Challenges",
+      "authors": "Georgakopoulou VE, Trakas N, Pitiriga VC.",
+      "venue": "Preprints.org",
+      "published": "2026-12-02",
+      "url": "https://doi.org/10.20944/preprints202612.0166.v1",
+      "source": "preprint",
+      "score": 3
+    },
+    {
+      "doi": "10.64898/2026.11.30.769921",
+      "title": "NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties",
+      "authors": "Amani K, Amirabadi DG.",
+      "venue": "bioRxiv",
+      "published": "2026-12-01",
+      "url": "https://doi.org/10.64898/2026.11.30.769921",
+      "source": "preprint",
+      "score": 14
+    },
+    {
+      "doi": "10.64898/2026.11.29.770027",
+      "title": "Computational Redesign of VEGF-A-Binding Miniproteins Enhances Their Stability and Inhibitory Potency",
+      "authors": "Useini A, Geist C, Schöler A, Weiße R, Sträter N, Kalkhof S, Künze G.",
+      "venue": "bioRxiv",
+      "published": "2026-12-01",
+      "url": "https://doi.org/10.64898/2026.11.29.770027",
+      "source": "preprint",
+      "score": 3
+    },
+    {
+      "doi": "10.64898/2026.11.25.769346",
+      "title": "DASTevolve: Evolving executable protein-design programs with large language models",
+      "authors": "Zhao Y, Gao Z, Wang J, Wang K, Chen J, Gu C, Heng P, Hsieh C.",
+      "venue": "bioRxiv",
+      "published": "2026-11-28",
+      "url": "https://doi.org/10.64898/2026.11.25.769346",
+      "source": "preprint",
+      "score": 4
+    },
+    {
+      "doi": "10.21203/rs.3.rs-11524867/v1",
+      "title": "Engineered Neisseria meningitidis Outer Membrane Vesicle Nanoplatform for Tetravalent Dengue Virus Antigen Delivery Induces Balanced Humoral and Cellular Immune Responses",
+      "authors": "Ulgheri FM, Oliveira JP, Cagnoto D, Sucharschi F, Gaia B, Silva BBP, Lopez JM, Rosa LT, Finzi MA, Lancellotti M.",
+      "venue": "Research Square",
+      "published": "2026-11-27",
+      "url": "https://doi.org/10.21203/rs.3.rs-11524867/v1",
+      "source": "preprint",
+      "score": 3
+    },
+    {
+      "doi": "10.20944/preprints202611.2937.v1",
+      "title": "The Antibody-Epigenome-Parasite Axis in Malaria: Mechanisms of Protection, Immune Evasion and Translational Opportunities",
+      "authors": "Afrin F.",
+      "venue": "Preprints.org",
+      "published": "2026-11-27",
+      "url": "https://doi.org/10.20944/preprints202611.2937.v1",
+      "source": "preprint",
+      "score": 3
+    },
+    {
+      "doi": "10.1126/sciadv.ady1529",
+      "pmid": "43124186",
+      "title": "High-throughput antibody screening with high-quality factor nanophotonics and bioprinting",
+      "authors": "Abdollahramezani S, Omo-Lamai D, Bosman GP",
+      "venue": "Science advances",
+      "published": "2026 Dec 4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124186/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1002/cbic.70619",
+      "pmid": "43094298",
+      "title": "Identifying Small Molecule-Nanobody Pairs via Yeast Surface Display",
+      "authors": "Lin KM, Sun L, An H",
+      "venue": "Chembiochem : a European journal of chemical biology",
+      "published": "2026 Dec 4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094298/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1021/acschembio.6c00788",
+      "pmid": "43131309",
+      "title": "A Generic Antibody Binding Protein for Competition-Based Immunosensing",
+      "authors": "Stephany A, Scherer M, Höcker B",
+      "venue": "ACS chemical biology",
+      "published": "2026 Dec 3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131309/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1007/s11033-026-13221-8",
+      "pmid": "43130877",
+      "title": "Antibody-drug conjugates and immune modulation in cancer: mechanistic insights, clinical evidence, and challenges in combination immunotherapy",
+      "authors": "Bahr AR, Basem Y, Alaa AR",
+      "venue": "Molecular biology reports",
+      "published": "2026 Dec 3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130877/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1016/j.crmeth.2026.101674",
+      "pmid": "43126137",
+      "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
+      "authors": "Watson M, Latour S, Abazari G",
+      "venue": "Cell reports methods",
+      "published": "2026 Dec 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126137/",
+      "source": "pubmed",
+      "score": 3
+    }
+  ]
 }
