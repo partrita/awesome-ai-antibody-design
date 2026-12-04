@@ -1,0 +1,58 @@
+name: Add a resource
+description: Suggest a paper, model, dataset or tool for the list
+title: "[Resource] "
+labels: ["resource suggestion"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Primary link
+      description: GitHub repository, dataset page or paper URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Structure prediction & antibody modelling
+        - De novo design & generative models
+        - Affinity maturation & sequence optimisation
+        - Developability, humanisation & liabilities
+        - Datasets & benchmarks
+        - Open tools & utilities
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do?
+      description: One or two sentences in your own words. What problem does it solve?
+      placeholder: Predicts nanobody structures from sequence in seconds, without an MSA.
+    validations:
+      required: true
+
+  - type: input
+    id: reference
+    attributes:
+      label: Paper or documentation
+      description: DOI, bioRxiv link or docs URL that supports the description
+      placeholder: https://doi.org/10.1000/example
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The link is public and resolves without a login
+          required: true
+        - label: The licence allows at least non-commercial research use
+          required: true
+        - label: This is not already in the list
+          required: true
