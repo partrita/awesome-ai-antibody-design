@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:46:40.815887+00:00",
+  "generated_at": "2026-12-07T03:12:28.856165+00:00",
   "papers": [
     {
       "doi": "10.64898/2026.12.01.768171",
@@ -92,6 +92,17 @@
       "score": 3
     },
     {
+      "doi": "10.1021/acs.molpharmaceut.6c00204",
+      "pmid": "43137628",
+      "title": "Preclinical Evaluation of 64Cu/177Lu-Labelled ABD-VHH Nanobody for PD-L1-Positive Colorectal Cancer Theranostics",
+      "authors": "Ding L, Zhang R, Li J",
+      "venue": "Molecular pharmaceutics",
+      "published": "2026 Dec 4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137628/",
+      "source": "pubmed",
+      "score": 5
+    },
+    {
       "doi": "10.1126/sciadv.ady1529",
       "pmid": "43124186",
       "title": "High-throughput antibody screening with high-quality factor nanophotonics and bioprinting",
@@ -110,6 +121,28 @@
       "venue": "Chembiochem : a European journal of chemical biology",
       "published": "2026 Dec 4",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43094298/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1016/j.ijbiomac.2026.155518",
+      "pmid": "43139307",
+      "title": "Avidity-regulated immunoassay via antibody spatial orientation with nanozyme catalysis for sensitive detection of acetamiprid in vegetables",
+      "authors": "Chen G, Liu B, Zhang X",
+      "venue": "International journal of biological macromolecules",
+      "published": "2026 Dec 4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139307/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1371/journal.ppat.1014848",
+      "pmid": "43138409",
+      "title": "Broad-spectrum neutralization of C. difficile toxin B via structure-guided engineering of receptor-decoy antibody",
+      "authors": "Liu Z, Chen P, Manion J",
+      "venue": "PLoS pathogens",
+      "published": "2026 Dec 4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138409/",
       "source": "pubmed",
       "score": 3
     },
