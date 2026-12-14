@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-04T12:46:40.815887+00:00",
+  "generated_at": "2026-12-14T09:55:30.691235+00:00",
   "papers": [
+    {
+      "doi": "10.1080/19420862.2026.2773817",
+      "pmid": "43177870",
+      "title": "Decoding monoclonal antibody viscosities via chemical interaction fingerprints",
+      "authors": "Wei T, Wang H, Zhu J",
+      "venue": "mAbs",
+      "published": "2027 Dec 3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177870/",
+      "source": "pubmed",
+      "score": 3
+    },
     {
       "doi": "10.64898/2026.12.01.768171",
       "title": "Two-stage Dynamic Control Enabled by Computationally Designed Nanobody Based Enzyme Inhibitors",
@@ -143,6 +154,72 @@
       "venue": "Cell reports methods",
       "published": "2026 Dec 2",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43126137/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1073/pnas.2629543123",
+      "pmid": "43153512",
+      "title": "Decoding bispecific antibody developability: Design rules and predictive models from a 160-member library",
+      "authors": "Ritter S, Rand L, Karthick S",
+      "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+      "published": "2026 Dec 1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153512/",
+      "source": "pubmed",
+      "score": 5
+    },
+    {
+      "doi": "10.1016/j.xphs.2026.104651",
+      "pmid": "43172408",
+      "title": "Hydroxypropyl-β-cyclodextrin mitigates antibody self-association and high-concentration viscosity: A mechanism-based multi-platform study for mAb developability",
+      "authors": "Li MJ, Zhang H, Huang J",
+      "venue": "Journal of pharmaceutical sciences",
+      "published": "2026 Dec 1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172408/",
+      "source": "pubmed",
+      "score": 4
+    },
+    {
+      "doi": "10.5435/jaaosglobal-d-26-00181",
+      "pmid": "43172660",
+      "title": "ROXI-APEX Protocol: A Phase 3, Randomized, Open-Label Study to Evaluate the Efficacy and Safety of REGN7508, a Monoclonal Antibody Targeting Factor XI, Compared With Apixaban and Enoxaparin in Patients After Total Knee Arthroplasty",
+      "authors": "Kithcart AP, Onisko M, Li D",
+      "venue": "Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews",
+      "published": "2026 Dec 1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172660/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1016/j.jconrel.2026.115622",
+      "pmid": "43172587",
+      "title": "A novel nanobody targeting CACNA2D1 for selective protein therapeutic delivery to the heart",
+      "authors": "Wu J, Yu H, Zhong L",
+      "venue": "Journal of controlled release : official journal of the Controlled Release Society",
+      "published": "2026 Dec 1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172587/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1016/j.jconrel.2026.115630",
+      "pmid": "43172586",
+      "title": "Epitope-guided albumin-binding nanobody-drug conjugates exploit KRAS-driven macropinocytosis and FcRn recycling for selective tumor targeting",
+      "authors": "Wang R, Tang T, Chan M",
+      "venue": "Journal of controlled release : official journal of the Controlled Release Society",
+      "published": "2026 Dec 1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172586/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1016/j.tvjl.2026.107000",
+      "pmid": "43172576",
+      "title": "Preparation and Application of Oral Egg Yolk Antibody Against Piglet Viral Diarrhea",
+      "authors": "Hu X, Tang T, Hu X",
+      "venue": "Veterinary journal (London, England : 1997)",
+      "published": "2026 Dec 1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172576/",
       "source": "pubmed",
       "score": 3
     }
