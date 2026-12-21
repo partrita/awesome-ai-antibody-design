@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:55:30.691235+00:00",
+  "generated_at": "2026-12-21T01:02:14.797127+00:00",
   "papers": [
     {
       "doi": "10.1080/19420862.2026.2773817",
@@ -10,6 +10,176 @@
       "published": "2027 Dec 3",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43177870/",
       "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.64898/2026.12.12.769985",
+      "title": "IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling",
+      "authors": "IterMIX Labs Team, Xu S, Chen X.",
+      "venue": "bioRxiv",
+      "published": "2026-12-18",
+      "url": "https://doi.org/10.64898/2026.12.12.769985",
+      "source": "preprint",
+      "score": 8
+    },
+    {
+      "doi": "10.64898/2026.12.17.774732",
+      "title": "A Large-Scale Experimental Benchmark of Open-Source Generative Antibody Design Methods",
+      "authors": "Sledzieski S, Ismoldayeva A, Robertson N, Erives E, Larus-Stone N, Singhal A, Jing B.",
+      "venue": "bioRxiv",
+      "published": "2026-12-18",
+      "url": "https://doi.org/10.64898/2026.12.17.774732",
+      "source": "preprint",
+      "score": 5
+    },
+    {
+      "doi": "10.64898/2026.12.18.774847",
+      "title": "Zero-parameter protein binding energetics from dynamics with SOLARIS",
+      "authors": "Xia W, Xu Y, Zhao F, Gan Z, Wu X, Zhang X, Zhang Y, Zhang JZH.",
+      "venue": "bioRxiv",
+      "published": "2026-12-18",
+      "url": "https://doi.org/10.64898/2026.12.18.774847",
+      "source": "preprint",
+      "score": 4
+    },
+    {
+      "doi": "10.64898/2026.12.18.775075",
+      "title": "A split-luciferase platform for rapid in vivo screening of blood-brain barrier penetrating proteins",
+      "authors": "He Y, Wan Q, Zeng J, Hu D, Qin Q, Gao C, Wang H, Zhou W, Ying T, Li C, Shi H, Su Y.",
+      "venue": "bioRxiv",
+      "published": "2026-12-18",
+      "url": "https://doi.org/10.64898/2026.12.18.775075",
+      "source": "preprint",
+      "score": 3
+    },
+    {
+      "doi": "10.64898/2026.12.18.775095",
+      "title": "Expression, purification, and structural characterization of Chelonia mydas G6PC3",
+      "authors": "hu h, Guo X, Zhang G, Zhang W.",
+      "venue": "bioRxiv",
+      "published": "2026-12-18",
+      "url": "https://doi.org/10.64898/2026.12.18.775095",
+      "source": "preprint",
+      "score": 3
+    },
+    {
+      "doi": "10.21203/rs.3.rs-11355350/v1",
+      "title": "Neuroinflammatory Vulnerability Windows in Trisomy 21: A Hypothesis for Preclinical Investigation of IL-13/TSLP Modulation During Fetal Neurodevelopment",
+      "authors": "Sandler L.",
+      "venue": "Research Square",
+      "published": "2026-12-18",
+      "url": "https://doi.org/10.21203/rs.3.rs-11355350/v1",
+      "source": "preprint",
+      "score": 3
+    },
+    {
+      "doi": "10.64898/2026.12.15.774388",
+      "title": "Adapting protein language models to the candidate pool: Transductive learning for antibody developability under distribution shift",
+      "authors": "Masud ZI, Boroumand M.",
+      "venue": "bioRxiv",
+      "published": "2026-12-17",
+      "url": "https://doi.org/10.64898/2026.12.15.774388",
+      "source": "preprint",
+      "score": 9
+    },
+    {
+      "doi": "10.64898/2026.12.16.774399",
+      "title": "Terminal constraints from a bovine ultralong antibody CDR3 expand functional sequence space in an MCoTI-derived knottin library",
+      "authors": "Porth OT, Wendlandt C, Yap K, Luk S, Williams L, De Matias KA, Song A, Traynelis K, Krum D, Durek T, Harvey PJ, Craik DJ, Wittrup KD.",
+      "venue": "bioRxiv",
+      "published": "2026-12-17",
+      "url": "https://doi.org/10.64898/2026.12.16.774399",
+      "source": "preprint",
+      "score": 6
+    },
+    {
+      "doi": "10.64898/2026.12.16.774716",
+      "title": "The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.",
+      "authors": "Wang W, Cai Y, Meng J, Bastieri D, Rigden D, zonta F.",
+      "venue": "bioRxiv",
+      "published": "2026-12-17",
+      "url": "https://doi.org/10.64898/2026.12.16.774716",
+      "source": "preprint",
+      "score": 4
+    },
+    {
+      "doi": "10.64898/2026.12.16.773401",
+      "title": "AbLab: A Multi-Instance, Multi-Task Model for Antibody Developability Predictions",
+      "authors": "Kannan D, Dundar M, McCrocklin K, Attia L, Rahimifard L, Rollins ZA, Kanakia A, Vaddadi SM, Chai Q, Truhlar S, Adams AC, Drysdale E, Stojanov P, Holo S, Ayivor F, Nanda N, Apple A, Chodavarapu K.",
+      "venue": "bioRxiv",
+      "published": "2026-12-17",
+      "url": "https://doi.org/10.64898/2026.12.16.773401",
+      "source": "preprint",
+      "score": 4
+    },
+    {
+      "doi": "10.64898/2026.12.17.774768",
+      "title": "BiLuC: Nanobody - NanoLuc Probes Convert Bimolecular Fluorescence Complementation into a Quantitative, High-Throughput BRET Readout",
+      "authors": "Bonn Garcia SJ, Afflerbach L, Hilger D, Schihada H.",
+      "venue": "bioRxiv",
+      "published": "2026-12-17",
+      "url": "https://doi.org/10.64898/2026.12.17.774768",
+      "source": "preprint",
+      "score": 3
+    },
+    {
+      "doi": "10.64898/2026.12.16.774315",
+      "title": "mRNA vaccine-launched protein nanoparticles elicit superior B cell activation and protection from viral disease",
+      "authors": "Walls AC, Marquette M, Tarte P, Murphy JD, Diao H, Hurbines S, Palowitch GM, Dulberger CL, Qiu Y, Ratner A, Mahimkar G, Wu N, Hoon-Hanks L, Galeev A, Malhi H, Mehravar E, Hefesha H, Davies LR, Gaynor RB, Poran A, Zuiani A.",
+      "venue": "bioRxiv",
+      "published": "2026-12-17",
+      "url": "https://doi.org/10.64898/2026.12.16.774315",
+      "source": "preprint",
+      "score": 3
+    },
+    {
+      "doi": "10.64898/2026.12.14.773835",
+      "title": "AbI: an agentic framework for therapeutic antibody optimisation",
+      "authors": "Ziv Y, Capel HL, Clarke B, Tierney S, Buick RJ, Marsden B, Deane CM.",
+      "venue": "bioRxiv",
+      "published": "2026-12-16",
+      "url": "https://doi.org/10.64898/2026.12.14.773835",
+      "source": "preprint",
+      "score": 5
+    },
+    {
+      "doi": "10.20944/preprints202612.1762.v1",
+      "title": "Recent Advances in Chemoimmunotherapy and Nanoparticle-Based Drug Delivery for Triple-Negative Breast Cancer",
+      "authors": "Okechukwu A, Akala EO.",
+      "venue": "Preprints.org",
+      "published": "2026-12-16",
+      "url": "https://doi.org/10.20944/preprints202612.1762.v1",
+      "source": "preprint",
+      "score": 3
+    },
+    {
+      "doi": "10.21203/rs.3.rs-12085732/v1",
+      "title": "OncoSML-TME Surgery-Free Cancer Immunotherapy via Five-Layer Self-Adjuvanting mRNA Vaccine",
+      "authors": "Bardhan A.",
+      "venue": "Research Square",
+      "published": "2026-12-15",
+      "url": "https://doi.org/10.21203/rs.3.rs-12085732/v1",
+      "source": "preprint",
+      "score": 4
+    },
+    {
+      "doi": "10.64898/2026.12.10.773089",
+      "title": "LUMINAS: An accessible spatial proteomics framework for interrogating the nervous system in development and disease",
+      "authors": "D’Souza SP, Higgins M, Young BK, Shahrokh JDF, Nardini D, Fisher A, Salazar RM, Goldberg JL, Waclaw RR, Robinson JE.",
+      "venue": "bioRxiv",
+      "published": "2026-12-15",
+      "url": "https://doi.org/10.64898/2026.12.10.773089",
+      "source": "preprint",
+      "score": 3
+    },
+    {
+      "doi": "10.64898/2026.12.13.773716",
+      "title": "Genomic signatures of immune escape identify shared antigenic profiles among <i>Plasmodium</i> antigens",
+      "authors": "Naung MT, Bareng AP, Balan B, Razook Z, Tichkule S, Guy AJ, Mehra S, Mehra S, Adams M, Kiniboro B, Laman M, Betuela I, Opi DH, Jex A, Beeson JG, De Koning-Ward T, Robinson L, Bowden R, Mueller I, Takala-Harrison S, Barry AE.",
+      "venue": "bioRxiv",
+      "published": "2026-12-14",
+      "url": "https://doi.org/10.64898/2026.12.13.773716",
+      "source": "preprint",
       "score": 3
     },
     {
@@ -158,6 +328,17 @@
       "score": 3
     },
     {
+      "doi": "10.1016/j.ejphar.2026.179461",
+      "pmid": "42918383",
+      "title": "Pharmacological targeting of Fc receptor and FcRn pathways: Therapeutic antibody engineering in immune-mediated disorders",
+      "authors": "Mobini S, Chizari M, Rismani E",
+      "venue": "European journal of pharmacology",
+      "published": "2026 Dec 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42918383/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
       "doi": "10.1073/pnas.2629543123",
       "pmid": "43153512",
       "title": "Decoding bispecific antibody developability: Design rules and predictive models from a 160-member library",
@@ -165,6 +346,17 @@
       "venue": "Proceedings of the National Academy of Sciences of the United States of America",
       "published": "2026 Dec 1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43153512/",
+      "source": "pubmed",
+      "score": 5
+    },
+    {
+      "doi": "10.1186/s13321-026-01364-6",
+      "pmid": "43212605",
+      "title": "ABFormer: a transformer-based model to enhance antibody-drug conjugates activity prediction through contextualized antibody-antigen embedding",
+      "authors": "Katabathuni R, Loka V, Gogte S",
+      "venue": "Journal of cheminformatics",
+      "published": "2026 Dec 1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212605/",
       "source": "pubmed",
       "score": 5
     },
@@ -220,6 +412,17 @@
       "venue": "Veterinary journal (London, England : 1997)",
       "published": "2026 Dec 1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43172576/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1002/cai2.70087",
+      "pmid": "43214327",
+      "title": "Chinese Expert Consensus on the Clinical Application of Antibody-Drug Conjugates in the Treatment of Malignant Tumors (2026 Edition)",
+      "authors": "Li L, Ma F, Wang J",
+      "venue": "Cancer innovation",
+      "published": "2026 Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214327/",
       "source": "pubmed",
       "score": 3
     }
