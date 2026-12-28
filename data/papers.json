@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:02:14.797127+00:00",
+  "generated_at": "2026-12-28T01:59:31.710633+00:00",
   "papers": [
     {
       "doi": "10.1080/19420862.2026.2773817",
@@ -10,6 +10,57 @@
       "published": "2027 Dec 3",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43177870/",
       "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1080/19420862.2026.2776880",
+      "pmid": "43228361",
+      "title": "A mouse model with inducible fate labeling of germinal center B cells for improved antibody discovery",
+      "authors": "Shinoda K, McDaniel J, Brannstrom K",
+      "venue": "mAbs",
+      "published": "2027 Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228361/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.21203/rs.3.rs-12121184/v2",
+      "title": "Prevention of Ad5 inter-fiber clamping by Gas6–Axl 2:2 complexes with a nanobody targeting the minor site is proposed to enhance cDC1 licensing to unlock durable CD8⁺ T cell memory",
+      "authors": "Yashin A.",
+      "venue": "Research Square",
+      "published": "2026-12-24",
+      "url": "https://doi.org/10.21203/rs.3.rs-12121184/v2",
+      "source": "preprint",
+      "score": 3
+    },
+    {
+      "doi": "10.21203/rs.3.rs-12046340/v1",
+      "title": "Fun-Ab uses yeast display to discriminate and enrich agonistic single-domain antibodies",
+      "authors": "Zabavnik¹ N, Medina¹ T, Barzilai¹ S, Rotemberg¹ O, Otmi¹ S, Cohen¹ B, Helman¹ D.",
+      "venue": "Research Square",
+      "published": "2026-12-23",
+      "url": "https://doi.org/10.21203/rs.3.rs-12046340/v1",
+      "source": "preprint",
+      "score": 6
+    },
+    {
+      "doi": "10.20944/preprints202612.2299.v1",
+      "title": "A Novel Humanized Anti-Cell Surface Plectin Antibody Displays Potent Anti-Tumor Activity in Cholangiocarcinoma",
+      "authors": "Wolf CL, Lees S, Burton R, Krawitz D, Crawford H, Reilley MJ, Kelly KA.",
+      "venue": "Preprints.org",
+      "published": "2026-12-22",
+      "url": "https://doi.org/10.20944/preprints202612.2299.v1",
+      "source": "preprint",
+      "score": 4
+    },
+    {
+      "doi": "10.64898/2026.12.18.775211",
+      "title": "Synchrotron X-ray fluorescence correlated to native axonal imaging reveals developmental and iron exposure-dependent changes in axonal and dendritic elemental signatures",
+      "authors": "Pilapong C, Kittilukana A, Kalayar Aye S, Sripattanakul S, Kelkoul I, Salome M, Castillo-Michel H, Ortega R, Carmona A.",
+      "venue": "bioRxiv",
+      "published": "2026-12-21",
+      "url": "https://doi.org/10.64898/2026.12.18.775211",
+      "source": "preprint",
       "score": 3
     },
     {
@@ -317,6 +368,17 @@
       "score": 3
     },
     {
+      "doi": "10.1016/j.xphs.2026.104670",
+      "pmid": "43243212",
+      "title": "Characterization of a chain-specific hinge-region O-glycan in an asymmetric bispecific antibody: Site localization, charge heterogeneity, and functional impact",
+      "authors": "Yang X, Zhang J, Huang W",
+      "venue": "Journal of pharmaceutical sciences",
+      "published": "2026 Dec 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243212/",
+      "source": "pubmed",
+      "score": 4
+    },
+    {
       "doi": "10.1016/j.crmeth.2026.101674",
       "pmid": "43126137",
       "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
@@ -335,6 +397,72 @@
       "venue": "European journal of pharmacology",
       "published": "2026 Dec 2",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42918383/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag972",
+      "pmid": "43242730",
+      "title": "Relation-Aware Graph-Hypergraph Networks for Antibody Sequence-Structure Co-Design",
+      "authors": "Wei J, Zhang S, Duan H",
+      "venue": "Bioinformatics (Oxford, England)",
+      "published": "2026 Dec 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242730/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1021/acssensors.6c01845",
+      "pmid": "43164742",
+      "title": "Electrostatic Control of Antibody Immobilization Significantly Enhances Linearity and Reliability in Label-Free Electrochemical Impedance Spectroscopy Biosensors",
+      "authors": "Hannon AJP, Bhattacharya S, Quintero-Jaime AF",
+      "venue": "ACS sensors",
+      "published": "2026 Dec 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164742/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1021/acssensors.6c02621",
+      "pmid": "43117182",
+      "title": "A Nanobody and Terbium-to-Quantum Dot Förster Resonance Energy Transfer Immunoassay for the Rapid and Sensitive Detection of Soluble Thrombomodulin and D-Dimer",
+      "authors": "Jia C, Wu K, Li W",
+      "venue": "ACS sensors",
+      "published": "2026 Dec 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117182/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1016/j.nbt.2026.10.002",
+      "pmid": "42830129",
+      "title": "Assessing the sustainability of fed-batch and continuous process formats for monoclonal antibody manufacturing via bioprocess modeling",
+      "authors": "Smith BT, Hamilton K, McClure M",
+      "venue": "New biotechnology",
+      "published": "2026 Dec 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42830129/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.1016/j.nbt.2026.09.004",
+      "pmid": "42735877",
+      "title": "Sequence optimization targeting mRNA stability enhances monoclonal antibody titers in CHO cells",
+      "authors": "Schneckener S, Haag K, Leweke S",
+      "venue": "New biotechnology",
+      "published": "2026 Dec 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42735877/",
+      "source": "pubmed",
+      "score": 3
+    },
+    {
+      "doi": "10.3724/abbs.2025256",
+      "pmid": "42178281",
+      "title": "Screening and structural characterization of a nanobody targeting a thermostable green fluorescent protein",
+      "authors": "Li Y, Gu W, Ni A",
+      "venue": "Acta biochimica et biophysica Sinica",
+      "published": "2026 Dec 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42178281/",
       "source": "pubmed",
       "score": 3
     },
